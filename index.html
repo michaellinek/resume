@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Michael Linek — Technology Transformation Executive</title>
+<title>Michael Linek — Information Technology Executive</title>
 <meta name="description" content="Portfolio site covering 25+ years leading ERP modernization and enterprise IT transformation — including Nexus 365®, the AI-enabled SaaS platform Michael built from concept to commercial product.">
 
 <!-- Open Graph / LinkedIn -->
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Michael Linek — Technology Transformation Executive">
+<meta property="og:title" content="Michael Linek — Information Technology Executive">
 <meta property="og:description" content="Portfolio site covering 25+ years leading ERP modernization and enterprise IT transformation — including Nexus 365®, the AI-enabled SaaS platform Michael built from concept to commercial product.">
 <meta property="og:url" content="https://michaellinek.github.io/resume/">
 <meta property="og:image" content="https://michaellinek.github.io/resume/og-image.png">
@@ -17,7 +17,7 @@
 
 <!-- Twitter Card (some platforms fall back to this) -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Michael Linek — Technology Transformation Executive">
+<meta name="twitter:title" content="Michael Linek — Information Technology Executive">
 <meta name="twitter:description" content="Portfolio site covering 25+ years leading ERP modernization and enterprise IT transformation — including Nexus 365®, the AI-enabled SaaS platform Michael built from concept to commercial product.">
 <meta name="twitter:image" content="https://michaellinek.github.io/resume/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -166,6 +166,37 @@
     color:var(--ink-600);
     max-width:700px;
   }
+
+  /* ---------- LEADERSHIP IMPACT ---------- */
+  .impact{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:16px;
+  }
+  .impact-card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-top:3px solid var(--amber-500);
+    padding:22px 24px;
+  }
+  .impact-card.lead{grid-column:1/-1;}
+  .impact-card .fig{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:26px;
+    line-height:1.2;
+    color:var(--navy-800);
+  }
+  .impact-card.lead .fig{font-size:clamp(34px, 6vw, 46px);}
+  .impact-card h3{
+    font-size:16px;
+    margin:8px 0 6px 0;
+  }
+  .impact-card p{
+    margin:0;
+    font-size:14.5px;
+    color:var(--ink-600);
+  }
+  @media (max-width:600px){ .impact{grid-template-columns:1fr;} }
 
   /* ---------- NEXUS 365 FEATURE ---------- */
   .nexus{
@@ -351,7 +382,7 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">Technology Executive — ERP · Cloud · Applied AI</div>
+    <div class="eyebrow">Information Technology Executive — ERP · Cloud · Applied AI</div>
     <h1>Michael <span>Linek</span></h1>
     <p class="role">Transformation leader turning complex, multi-ERP enterprises into governed, AI-enabled platforms — 25+ years driving IT modernization, systems integration, and large-budget delivery.</p>
     <div class="contact-row">
@@ -376,8 +407,39 @@
     <p>IT executive with 25+ years leading enterprise technology organizations, from Fortune 500 IT divisions to global ERP implementations. Builds and manages high-performing Development, QA, and Architecture teams, combining budget and team leadership ($14M OpEx, $30M CapEx, 70-person organizations) with deep enterprise systems expertise spanning ERP platforms (Dynamics 365, SAP, PeopleSoft), cloud infrastructure (Azure, AWS), and applied AI. Currently leads technology strategy, architecture, and team-building for a global consulting practice, including the creation of Nexus 365® — an Azure-hosted SaaS platform that automates ERP configuration management. Known for turning around troubled systems, standing up teams from the ground up, and delivering measurable revenue and efficiency gains.</p>
   </section>
 
+  <section>
+    <div class="section-head"><span class="tag">02</span><h2>Leadership Impact</h2></div>
+    <div class="impact">
+      <div class="impact-card lead">
+        <div class="fig">&lt;15%</div>
+        <h3>Voluntary turnover on a 70-person team</h3>
+        <p>Led the team alongside a $14M OpEx budget and $30M in annual CapEx across four different lines of business, a large portfolio of custom applications, and two ERP systems with SOX responsibilities.</p>
+      </div>
+      <div class="impact-card">
+        <div class="fig">+10% sales</div>
+        <h3>Loyalty program in eight months</h3>
+        <p>One consumer loyalty system, delivered for both the retail and restaurant businesses.</p>
+      </div>
+      <div class="impact-card">
+        <div class="fig">Concept to revenue</div>
+        <h3>Nexus 365® as a commercial product</h3>
+        <p>Took an AI-enhanced SaaS idea to market. It automates configuration management to prevent ERP failures.</p>
+      </div>
+      <div class="impact-card">
+        <div class="fig">Ground up</div>
+        <h3>Development and QA organizations</h3>
+        <p>Set the hiring practices, team structure, and delivery processes for groups including a distributed global team of 15 and a 70-person corporate systems division.</p>
+      </div>
+      <div class="impact-card">
+        <div class="fig">Multimillion-dollar</div>
+        <h3>Systems portfolios under one architecture</h3>
+        <p>Own the strategy and governance that guide technology decisions across ERP, cloud infrastructure, and custom applications.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="nexus-section">
-    <div class="section-head"><span class="tag">02</span><h2>Featured IP — Nexus 365®</h2></div>
+    <div class="section-head"><span class="tag">03</span><h2>Featured IP — Nexus 365®</h2></div>
     <div class="nexus">
       <div>
         <span class="badge">U.S. PATENT · REGISTERED TRADEMARK</span>
@@ -396,7 +458,7 @@
   </section>
 
   <section>
-    <div class="section-head"><span class="tag">03</span><h2>Core Competencies</h2></div>
+    <div class="section-head"><span class="tag">04</span><h2>Core Competencies</h2></div>
     <div class="comp-grid">
       <div class="comp-cell"><strong>Leadership</strong>Global Business &amp; Technology Leadership, Strategic Vision / Execution, Business Relationship Management</div>
       <div class="comp-cell"><strong>Team &amp; Governance</strong>Team Building &amp; Organizational Design, IT Governance &amp; Architecture Standards, Project Management Office</div>
@@ -406,7 +468,7 @@
   </section>
 
   <section>
-    <div class="section-head"><span class="tag">04</span><h2>Experience</h2></div>
+    <div class="section-head"><span class="tag">05</span><h2>Experience</h2></div>
 
     <div class="role-row">
       <details open>
@@ -510,15 +572,15 @@
   </section>
 
   <section>
-    <div class="section-head"><span class="tag">05</span><h2>AI Certification Roadmap</h2></div>
+    <div class="section-head"><span class="tag">06</span><h2>AI Certification Roadmap</h2></div>
     <div class="cert-track">
       <div class="cert-item">
-        <span class="code">AI-900</span>
+        <span class="code">AI-901</span>
         <span class="name">Azure AI Fundamentals<span class="sub">Microsoft</span></span>
         <span class="status in-progress">IN PROGRESS</span>
       </div>
       <div class="cert-item">
-        <span class="code">MB-731</span>
+        <span class="code">AB-731</span>
         <span class="name">AI Transformation Leader<span class="sub">Microsoft</span></span>
         <span class="status in-progress">IN PROGRESS</span>
       </div>
@@ -531,7 +593,7 @@
   </section>
 
   <section>
-    <div class="section-head"><span class="tag">06</span><h2>Professional Development</h2></div>
+    <div class="section-head"><span class="tag">07</span><h2>Professional Development</h2></div>
     <div class="cert-track">
       <div class="cert-item" style="grid-template-columns:1fr 130px;">
         <span class="name">Gartner-Led Strategic Planning Workshops</span>
@@ -552,7 +614,7 @@
 
 <footer>
   <div class="wrap">
-    <span>Michael Linek — Technology Transformation Executive</span>
+    <span>Michael Linek — Information Technology Executive</span>
     <span><a href="mailto:michael.linek28@gmail.com">Get in touch</a></span>
   </div>
 </footer>
